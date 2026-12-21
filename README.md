@@ -3,8 +3,8 @@ Welcome to my little corner of Github!
 -- I make content on YouTube & Tiktok, mainly shortform :D
 
 ## On the channel 🎥
-- VR 👾 ~ (Virtual Reality - Open to skits/Idea's! 
-- Roblox 🧱 ~ (Mainly horror - Open to idea's!
+- VR!  ~ (Virtual Reality - Open to skits/Idea's!
+- Roblox! ~ (Mainly horror - Open to idea's!
 
 ## If you have any idea's 🤝
 - (VR or Roblox) ~
