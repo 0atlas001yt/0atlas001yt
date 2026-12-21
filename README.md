@@ -13,5 +13,6 @@ You can find me on again, YouTube and or TikTok!, and if you'd thought of someth
 - [TikTok Link (CLICK ME)](https://www.tiktok.com/@0atlas001yt)
 
 ***Take care of yourself, you matter!*** 🥰
--- Profile Picture made by *me*!
+
+---Profile Picture made by *me*!
 <img width="227" height="227" alt="0atlas001yt_PFP_21" src="https://github.com/user-attachments/assets/dd61466e-c7f2-4336-a1fc-214f09fde60f" />
