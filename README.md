@@ -1,5 +1,5 @@
 # Heya, I'm Atlas ^w^
-Welcome to my little corner of Github!
+**Welcome to my little corner of Github!**
 -- I make content on YouTube & Tiktok, mainly shortform :D
 
 ## On the channel 🎥
