@@ -4,11 +4,11 @@
 
 <p align="center">
   <a href="https://www.youtube.com/@0atlas001yt?sub_confirmation=1">
-    <img alt="YouTube subscribers" title="Subscribe to my YouTube channel" src="https://img.shields.io/youtube/channel/subscribers/UC6dq3Vv-Gj5nD9pnRN_aCCA?style=for-the-badge&logo=youtube&logoColor=white&label=Subscribers&color=ff0000"/></a>
+    <img alt="YouTube subscribers" title="Subscribe to my YouTube channel" src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UC6dq3Vv-Gj5nD9pnRN_aCCA?style=for-the-badge&logo=youtube&logoColor=white&label=Subscribers&color=ff0000"/></a>
   <a href="https://www.youtube.com/@0atlas001yt">
-    <img alt="YouTube views" title="YouTube views" src="https://img.shields.io/youtube/channel/views/UC6dq3Vv-Gj5nD9pnRN_aCCA?style=for-the-badge&logo=youtube&logoColor=white&label=Views&color=cc0000"/></a>
+    <img alt="YouTube views" title="YouTube views" src="https://custom-icon-badges.demolab.com/youtube/channel/views/UC6dq3Vv-Gj5nD9pnRN_aCCA?style=for-the-badge&logo=eye&logoColor=white&label=Views&color=cc0000"/></a>
   <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img alt="Profile visitors" title="GitHub profile visitors" src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&label=Visitors&color=236ad3"/></a>
+    <img alt="Profile visitors" title="GitHub profile visitors" src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&label=%F0%9F%91%80+Visitors&color=236ad3"/></a>
 </p>
 
 ## On the channel 🎥
@@ -21,4 +21,4 @@ You can find me on again, YouTube and or TikTok!, and if you'd thought of someth
 - [YouTube Link (CLICK ME)](https://www.youtube.com/@0atlas001yt)
 - [TikTok Link (CLICK ME)](https://www.tiktok.com/@0atlas001yt)
 
-Take care of yourself, you matter! 🥰
+***Take care of yourself, you matter!*** 🥰
