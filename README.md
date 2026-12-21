@@ -3,12 +3,12 @@
 -- I make content on YouTube & Tiktok, mainly shortform :D
 
 <p align="center">
-  <a href="https://www.youtube.com/c/DevProTips?sub_confirmation=1">
-    <img alt="youtube subscribers" title="Subscribe to my YouTube channel" src="https://pokegoplaces.com/github/youtube-stats-badges/subscribers-badge.php"/></a>
-  <a href="https://www.youtube.com/c/DevProTips">
-    <img alt="youtube views" title="YouTube views" src="https://pokegoplaces.com/github/youtube-stats-badges/view-count-badge.php"/></a> 
-  <a href="https://github.com/DenverCoder1/Simple-View-Counter">
-    <img alt="views" title="GitHub profile views" src="https://pokegoplaces.com/github/DenverCoder1-profile-views"/></a>
+  <a href="https://www.youtube.com/@0atlas001yt?sub_confirmation=1">
+    <img alt="YouTube subscribers" title="Subscribe to my YouTube channel" src="https://img.shields.io/youtube/channel/subscribers/UC6dq3Vv-Gj5nD9pnRN_aCCA?style=for-the-badge&logo=youtube&logoColor=white&label=Subscribers&color=ff0000"/></a>
+  <a href="https://www.youtube.com/@0atlas001yt">
+    <img alt="YouTube views" title="YouTube views" src="https://img.shields.io/youtube/channel/views/UC6dq3Vv-Gj5nD9pnRN_aCCA?style=for-the-badge&logo=youtube&logoColor=white&label=Views&color=cc0000"/></a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img alt="Profile visitors" title="GitHub profile visitors" src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&label=Visitors&color=236ad3"/></a>
 </p>
 
 ## On the channel 🎥
